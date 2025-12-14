@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Meds Reminder",
+    "slug": "meds-reminder",
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#ffffff"
+        }
+      ]
+    ],
+    "android": {
+      "useNextNotificationsApi": true,
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "RECEIVE_BOOT_COMPLETED"
+      ],
+      "package": "iottt.tt",
+      "googleServicesFile": "./google-services.json"
+    },
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    }
+  }
+}
